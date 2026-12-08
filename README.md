@@ -1,12 +1,12 @@
 # Quantitative Vesicle Analysis v7.0.8
 
-A desktop GUI and command-line pipeline for quantifying fluorescence in giant unilamellar vesicles (GUVs) from microscope images. It segments vesicles with Cellpose on a structural channel, supports manual mask review and correction, measures membrane, lumen and local-background intensity in a separate quantified channel, and produces per-replicate statistics and publication-ready plots (SVG/PDF). See [Install and run](#install-and-run) to get started.
+A desktop GUI and command-line pipeline for quantifying fluorescence in giant unilamellar vesicles (GUVs) from microscope images. It segments vesicles with Cellpose on a structural channel, supports manual mask review and correction, measures membrane, lumen and local-background intensity in a separate quantified channel, and produces per-replicate statistics and publication-ready plots (SVG/PDF). See [Install and run](#install-and-run) to get started and [Methods](Methods_image_analysis.md) for a methods-section template.
 
 ## What's new
 
-**v7.0.8 — Editable log-axis exports.** Fixes oversized hidden bars in SVG/PDF files that prevented moving them in Illustrator. Re-export affected plots with this version.
+**v7.0.8 — Editable log-axis exports.** Fixes oversized hidden bars in SVG/PDF files that prevented moving them in Illustrator. Re-export affected plots with this version. See [release notes](UPDATE_V7_0_8.md).
 
-**v7.0.7 — Import replicate data.** Step 6 can plot already summarized plate-reader measurements from Excel or CSV using the normal mean-bar renderer. Includes paired comparisons with Holm correction, SD/SEM, editable axes, and vector exports. No Results folder is required.
+**v7.0.7 — Import replicate data.** Step 6 can plot already summarized plate-reader measurements from Excel or CSV using the normal mean-bar renderer. See [replicate import instructions](REPLICATE_IMPORT.md). Includes paired comparisons with Holm correction, SD/SEM, editable axes, and vector exports. No Results folder is required.
 
 **v7.0.6 — Closer columns for Bars + experiment means.** In Step 6, leave the shared Plot size width on Auto for the compact layout. With standard bar settings, each bar fills about 55% of the distance to the next column in the same hierarchy group. An explicit plot width takes precedence. The x and y axes export as individual black SVG paths. Y-axis ticks are black and tick numbers export as editable text.
 
@@ -49,6 +49,8 @@ Install this release in its own folder and open the same reviewed Results folder
 Keep Condition or other groups you want to keep separate in the plot hierarchy. With Condition and Time-point plotted, rep2’s After mean is divided by rep2’s Before mean in that same condition. A valid baseline plots at 1. If the matching baseline is missing, nonfinite or not positive, that replicate/group has no normalized value; the normalization CSV records why. If the baseline has no eligible data anywhere, the preview asks you to select another reference. Existing condition normalization continues to match within time point.
 
 Existing object IDs, measurement schema, plot configurations, command filenames, and draft lookup keys are retained.
+
+[Validation results and screenshots](VALIDATION_V7.md)
 
 ## Install and run
 
