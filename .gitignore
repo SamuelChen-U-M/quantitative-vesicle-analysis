@@ -1,0 +1,34 @@
+# Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Analysis output and experiment data (keep raw images and results out of the repo)
+Results/
+Results_*/
+*.tif
+*.tiff
+*.nd2
+*.czi
+*.lif
+experiment.json
+
+# Cellpose / PyTorch model downloads
+.cellpose/
+*.pth
+
+# Logs
+*.log
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+~$*.xlsx

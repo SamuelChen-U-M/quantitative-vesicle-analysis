@@ -1,0 +1,39 @@
+# Quantitative Vesicle Analysis v5 - Python dependencies
+# Install with: pip install -r requirements.txt
+
+# GUI framework (only needed for vesicle_analysis_gui.py; the command-line
+# scripts run without it)
+PyQt6>=6.0.0
+
+# Scientific computing
+numpy>=1.20.0
+# scipy is REQUIRED, not optional: distance transforms, the radial profile
+# sampler and connected-component labelling all depend on it. v3 listed it
+# nowhere yet imported it, so compartment measurements failed at run time on a
+# clean install.
+scipy>=1.7.0
+# scikit-image is REQUIRED: it is the single morphology backend in v5. The v3
+# OpenCV fallback computed several shape descriptors with different conventions,
+# so results differed depending on which packages happened to be installed.
+scikit-image>=0.19.0
+
+# Plotting
+# QtAgg review canvas supports PyQt6 starting with Matplotlib 3.5.
+matplotlib>=3.5.0
+
+# Image I/O
+tifffile>=2021.0.0
+Pillow>=8.0.0
+imageio>=2.9.0
+# Used by the mask editor for freehand polygon drawing
+opencv-python>=4.5.0
+
+# Cytation 5 naming system: the Excel plate-map template (import and "New Excel
+# Template"). Optional - a pasted grid or a CSV plate map works without it.
+openpyxl>=3.0.0
+
+# Segmentation
+cellpose>=4.2.1.1
+
+# For NVIDIA GPU support, install the PyTorch build that matches the system's
+# CUDA version before installing these requirements.

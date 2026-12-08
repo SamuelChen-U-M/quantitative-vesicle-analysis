@@ -1,0 +1,13 @@
+{
+  "_instructions": "EXAMPLE ONLY. Replace these coordinates and acquisition settings with independently matched multicolour bead centers. Coordinates are [row, column] in pixels. Do not use this synthetic example as an instrument calibration.",
+  "image_shape": [512, 511],
+  "micron_per_pixel": 0.23,
+  "acquisition_notes": "Replace with objective, zoom, optical paths, date, sample medium and bead slide details.",
+  "channels": {
+    "561": {
+      "kind": "translation",
+      "structural_rc": [[40, 40], [40, 470], [470, 40], [470, 470], [250, 250]],
+      "signal_rc": [[40, 40], [40, 470], [470, 40], [470, 470], [250, 250]]
+    }
+  }
+}
